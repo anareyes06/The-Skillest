@@ -1,0 +1,94 @@
+[
+  {
+    "Id": 1,
+    "Name": "In-Store"
+  },
+  {
+    "Id": 2,
+    "Name": "To Go"
+  },
+  {
+    "Id": 3,
+    "Name": "Online AS"
+  },
+  {
+    "Id": 4,
+    "Name": "Online"
+  },
+  {
+    "Id": 6,
+    "Name": "Delivery Service"
+  },
+  {
+    "Id": 7,
+    "Name": "Catering"
+  },
+  {
+    "Id": 11,
+    "Name": "Door Dash"
+  },
+  {
+    "Id": 12,
+    "Name": "Uber Eats"
+  },
+  {
+    "Id": 13,
+    "Name": "Amazon"
+  },
+  {
+    "Id": 14,
+    "Name": "BITESQUAD"
+  },
+  {
+    "Id": 15,
+    "Name": "DELIVERLOGIC"
+  },
+  {
+    "Id": 16,
+    "Name": "WOTW"
+  },
+  {
+    "Id": 17,
+    "Name": "BYRDS"
+  },
+  {
+    "Id": 18,
+    "Name": "Waitr"
+  },
+  {
+    "Id": 19,
+    "Name": "Delicious"
+  },
+  {
+    "Id": 20,
+    "Name": "GRUBHUB"
+  },
+  {
+    "Id": 21,
+    "Name": "POSTMATES"
+  },
+  {
+    "Id": 22,
+    "Name": "COSMIC WINGS"
+  },
+  {
+    "Id": 23,
+    "Name": "ASAP"
+  },
+  {
+    "Id": 24,
+    "Name": "Olo - Mastercard"
+  },
+  {
+    "Id": 25,
+    "Name": "Olo - Visa"
+  },
+  {
+    "Id": 26,
+    "Name": "Olo - Discover"
+  },
+  {
+    "Id": 27,
+    "Name": "Olo - Amex"
+  }
+]

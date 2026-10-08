@@ -1,0 +1,1297 @@
+[
+  {
+    "Id": 1,
+    "Name": "Topeka",
+    "OpenDate": "1990-01-01",
+    "ClosedDate": null,
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 2,
+    "Name": "Manhattan",
+    "OpenDate": "1992-04-07",
+    "ClosedDate": null,
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 3,
+    "Name": "Old Cheney",
+    "OpenDate": "1993-04-20",
+    "ClosedDate": null,
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 4,
+    "Name": "St. Joseph",
+    "OpenDate": "1994-08-09",
+    "ClosedDate": "2024-07-28",
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 5,
+    "Name": "North Platte",
+    "OpenDate": "1995-08-15",
+    "ClosedDate": null,
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 6,
+    "Name": "Scottsbluff",
+    "OpenDate": "1995-10-15",
+    "ClosedDate": null,
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 7,
+    "Name": "Laramie",
+    "OpenDate": "1996-10-22",
+    "ClosedDate": "2019-08-30",
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 8,
+    "Name": "Gateway",
+    "OpenDate": "1996-08-13",
+    "ClosedDate": null,
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 9,
+    "Name": "Emporia",
+    "OpenDate": "1998-09-22",
+    "ClosedDate": null,
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 10,
+    "Name": "Rock Springs",
+    "OpenDate": "2004-07-27",
+    "ClosedDate": "2019-08-30",
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 11,
+    "Name": "Lubbock S Loop",
+    "OpenDate": "1994-10-11",
+    "ClosedDate": null,
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 12,
+    "Name": "Amarillo Soncy",
+    "OpenDate": "1995-03-07",
+    "ClosedDate": null,
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 13,
+    "Name": "Wichita Falls",
+    "OpenDate": "1995-12-05",
+    "ClosedDate": null,
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 14,
+    "Name": "Lawton",
+    "OpenDate": "1996-09-17",
+    "ClosedDate": null,
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 15,
+    "Name": "Ardmore",
+    "OpenDate": "1998-11-10",
+    "ClosedDate": null,
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 16,
+    "Name": "North 27th",
+    "OpenDate": "1999-07-27",
+    "ClosedDate": null,
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 17,
+    "Name": "Evansville",
+    "OpenDate": "1999-08-31",
+    "ClosedDate": "2018-06-30",
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 18,
+    "Name": "Q Street",
+    "OpenDate": "2000-07-17",
+    "ClosedDate": "2013-12-17",
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 19,
+    "Name": "Grand Island",
+    "OpenDate": "1999-12-14",
+    "ClosedDate": null,
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 20,
+    "Name": "Maryville",
+    "OpenDate": "2004-02-20",
+    "ClosedDate": null,
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 21,
+    "Name": "York AB",
+    "OpenDate": "2001-04-24",
+    "ClosedDate": null,
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 22,
+    "Name": "Gillette",
+    "OpenDate": "2001-07-31",
+    "ClosedDate": "2019-08-30",
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 23,
+    "Name": "Kearney",
+    "OpenDate": "2002-07-30",
+    "ClosedDate": null,
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 24,
+    "Name": "Columbus",
+    "OpenDate": "2002-12-17",
+    "ClosedDate": null,
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 25,
+    "Name": "Airport",
+    "OpenDate": "2001-12-03",
+    "ClosedDate": "2017-07-10",
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 26,
+    "Name": "Bayou",
+    "OpenDate": "2001-12-03",
+    "ClosedDate": "2018-09-21",
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 27,
+    "Name": "Durant",
+    "OpenDate": "2015-12-28",
+    "ClosedDate": null,
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 28,
+    "Name": "Destin",
+    "OpenDate": "2001-12-03",
+    "ClosedDate": "2023-12-17",
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 29,
+    "Name": "Government",
+    "OpenDate": "2001-12-03",
+    "ClosedDate": "2018-01-06",
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 30,
+    "Name": "Amarillo Blvd",
+    "OpenDate": "2004-12-13",
+    "ClosedDate": "2018-11-13",
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 31,
+    "Name": "Nine Mile",
+    "OpenDate": "2001-12-03",
+    "ClosedDate": null,
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 32,
+    "Name": "Foley",
+    "OpenDate": "2001-12-03",
+    "ClosedDate": null,
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 33,
+    "Name": "Ocean Springs",
+    "OpenDate": "2001-12-03",
+    "ClosedDate": null,
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 34,
+    "Name": "Crestview",
+    "OpenDate": "2001-12-03",
+    "ClosedDate": null,
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 35,
+    "Name": "McAllen South",
+    "OpenDate": "2003-06-02",
+    "ClosedDate": null,
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 36,
+    "Name": "McAllen North",
+    "OpenDate": "2003-06-02",
+    "ClosedDate": null,
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 37,
+    "Name": "Laredo",
+    "OpenDate": "2003-06-02",
+    "ClosedDate": null,
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 38,
+    "Name": "Harlingen",
+    "OpenDate": "2003-06-02",
+    "ClosedDate": null,
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 39,
+    "Name": "Corpus Christi",
+    "OpenDate": "2003-06-02",
+    "ClosedDate": null,
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 40,
+    "Name": "Lubbock 4th St",
+    "OpenDate": "2005-03-28",
+    "ClosedDate": "2017-10-30",
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 41,
+    "Name": "Altus",
+    "OpenDate": "2005-11-07",
+    "ClosedDate": null,
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 42,
+    "Name": "Ada",
+    "OpenDate": "2006-04-03",
+    "ClosedDate": null,
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 43,
+    "Name": "Edinburg",
+    "OpenDate": "2006-09-11",
+    "ClosedDate": null,
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 44,
+    "Name": "Hastings",
+    "OpenDate": "2012-05-07",
+    "ClosedDate": "2018-06-30",
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 45,
+    "Name": "Cheyenne",
+    "OpenDate": "2011-10-24",
+    "ClosedDate": "2019-08-30",
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 46,
+    "Name": "Duncan",
+    "OpenDate": "2012-12-10",
+    "ClosedDate": null,
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 47,
+    "Name": "Weslaco",
+    "OpenDate": "2014-06-09",
+    "ClosedDate": null,
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 48,
+    "Name": "Portland",
+    "OpenDate": "2014-10-13",
+    "ClosedDate": null,
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 49,
+    "Name": "Palmhurst",
+    "OpenDate": "2015-12-17",
+    "ClosedDate": null,
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 50,
+    "Name": "Bradley",
+    "OpenDate": "2010-01-01",
+    "ClosedDate": null,
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 51,
+    "Name": "Calumet City",
+    "OpenDate": "2010-01-01",
+    "ClosedDate": "2018-04-21",
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 52,
+    "Name": "Grand Avenue",
+    "OpenDate": "2010-01-01",
+    "ClosedDate": null,
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 53,
+    "Name": "Country Club Hills",
+    "OpenDate": "2010-01-01",
+    "ClosedDate": "2018-06-30",
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 54,
+    "Name": "Crestwood",
+    "OpenDate": "2010-01-01",
+    "ClosedDate": null,
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 55,
+    "Name": "Dekalb",
+    "OpenDate": "2010-01-01",
+    "ClosedDate": "2018-06-30",
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 56,
+    "Name": "Elgin",
+    "OpenDate": "2010-01-01",
+    "ClosedDate": null,
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 57,
+    "Name": "Evergreen Park",
+    "OpenDate": "2010-01-01",
+    "ClosedDate": "2018-10-05",
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 58,
+    "Name": "Ford City",
+    "OpenDate": "2010-01-01",
+    "ClosedDate": "2018-06-30",
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 59,
+    "Name": "Hodgkins",
+    "OpenDate": "2010-01-01",
+    "ClosedDate": "2026-03-15",
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 60,
+    "Name": "Joliet",
+    "OpenDate": "2010-01-01",
+    "ClosedDate": null,
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 61,
+    "Name": "South Joliet",
+    "OpenDate": "2010-01-01",
+    "ClosedDate": "2018-06-30",
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 62,
+    "Name": "McHenry",
+    "OpenDate": "2010-01-01",
+    "ClosedDate": "2025-06-10",
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 63,
+    "Name": "Peru",
+    "OpenDate": "2010-01-01",
+    "ClosedDate": null,
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 64,
+    "Name": "Zion",
+    "OpenDate": "2010-01-01",
+    "ClosedDate": "2018-06-30",
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 65,
+    "Name": "Cabela Drive",
+    "OpenDate": "2016-02-08",
+    "ClosedDate": null,
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 66,
+    "Name": "Angola",
+    "OpenDate": "2002-06-11",
+    "ClosedDate": null,
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 67,
+    "Name": "Auburn",
+    "OpenDate": "2000-10-31",
+    "ClosedDate": null,
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 68,
+    "Name": "Chesterton",
+    "OpenDate": "2003-11-11",
+    "ClosedDate": "2016-11-06",
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 69,
+    "Name": "Clinton",
+    "OpenDate": "1993-12-21",
+    "ClosedDate": null,
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 70,
+    "Name": "Coventry",
+    "OpenDate": "1993-08-01",
+    "ClosedDate": null,
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 71,
+    "Name": "Elkhart",
+    "OpenDate": "1995-11-07",
+    "ClosedDate": "2018-09-21",
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 72,
+    "Name": "Fort Wayne",
+    "OpenDate": "2002-10-08",
+    "ClosedDate": null,
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 73,
+    "Name": "Goshen",
+    "OpenDate": "1998-10-19",
+    "ClosedDate": null,
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 74,
+    "Name": "Huntington",
+    "OpenDate": "1999-08-03",
+    "ClosedDate": null,
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 75,
+    "Name": "Kendallville",
+    "OpenDate": "2000-08-08",
+    "ClosedDate": null,
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 76,
+    "Name": "Lima Road",
+    "OpenDate": "1997-09-10",
+    "ClosedDate": null,
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 77,
+    "Name": "Merrillville",
+    "OpenDate": "1996-06-25",
+    "ClosedDate": null,
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 78,
+    "Name": "Granger",
+    "OpenDate": "1995-07-04",
+    "ClosedDate": null,
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 79,
+    "Name": "Mishawaka",
+    "OpenDate": "2003-12-16",
+    "ClosedDate": "2017-08-21",
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 80,
+    "Name": "Munster",
+    "OpenDate": "1997-12-09",
+    "ClosedDate": null,
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 81,
+    "Name": "Plymouth",
+    "OpenDate": "1999-12-07",
+    "ClosedDate": null,
+    "TimeZoneName": "America/New_York"
+  },
+  {
+    "Id": 82,
+    "Name": "Portage",
+    "OpenDate": "1999-12-14",
+    "ClosedDate": null,
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 83,
+    "Name": "Schererville",
+    "OpenDate": "1992-11-03",
+    "ClosedDate": "2018-11-13",
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 84,
+    "Name": "Ireland Road",
+    "OpenDate": "1997-11-25",
+    "ClosedDate": null,
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 85,
+    "Name": "South Bend",
+    "OpenDate": "1999-10-26",
+    "ClosedDate": "2018-06-30",
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 86,
+    "Name": "Valparaiso",
+    "OpenDate": "1995-04-24",
+    "ClosedDate": null,
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 87,
+    "Name": "Warsaw",
+    "OpenDate": "1998-07-14",
+    "ClosedDate": null,
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 88,
+    "Name": "Alexis",
+    "OpenDate": "1995-09-19",
+    "ClosedDate": null,
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 89,
+    "Name": "Defiance",
+    "OpenDate": "2000-12-12",
+    "ClosedDate": null,
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 90,
+    "Name": "Dussel",
+    "OpenDate": "1995-12-12",
+    "ClosedDate": null,
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 91,
+    "Name": "Findlay",
+    "OpenDate": "1997-10-28",
+    "ClosedDate": null,
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 92,
+    "Name": "Fremont",
+    "OpenDate": "2000-07-04",
+    "ClosedDate": null,
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 93,
+    "Name": "Lima",
+    "OpenDate": "1996-08-20",
+    "ClosedDate": null,
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 94,
+    "Name": "Lima East",
+    "OpenDate": "2005-09-20",
+    "ClosedDate": null,
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 95,
+    "Name": "Monroe",
+    "OpenDate": "1996-06-11",
+    "ClosedDate": null,
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 96,
+    "Name": "Northwood",
+    "OpenDate": "2002-11-18",
+    "ClosedDate": null,
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 97,
+    "Name": "Sylvania",
+    "OpenDate": "2002-07-16",
+    "ClosedDate": "2018-01-05",
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 98,
+    "Name": "Toledo",
+    "OpenDate": "2004-12-14",
+    "ClosedDate": "2017-07-31",
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 99,
+    "Name": "Boca Chica",
+    "OpenDate": "2016-10-17",
+    "ClosedDate": "2018-06-30",
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 100,
+    "Name": "Bob Bullock",
+    "OpenDate": "2016-10-10",
+    "ClosedDate": null,
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 101,
+    "Name": "Richmond Road",
+    "OpenDate": "1988-08-10",
+    "ClosedDate": "2016-08-28",
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 102,
+    "Name": "Nicholasville Road",
+    "OpenDate": "1989-10-09",
+    "ClosedDate": "2018-09-21",
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 103,
+    "Name": "Frankfort",
+    "OpenDate": "1993-03-01",
+    "ClosedDate": null,
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 104,
+    "Name": "Richmond KY",
+    "OpenDate": "1993-10-04",
+    "ClosedDate": "2018-06-30",
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 106,
+    "Name": "Winchester",
+    "OpenDate": "1996-01-29",
+    "ClosedDate": null,
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 107,
+    "Name": "Man-O-War",
+    "OpenDate": "1998-06-30",
+    "ClosedDate": "2018-01-15",
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 108,
+    "Name": "Nicholasville",
+    "OpenDate": "2000-05-08",
+    "ClosedDate": null,
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 109,
+    "Name": "Mt Sterling",
+    "OpenDate": "2000-09-18",
+    "ClosedDate": null,
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 110,
+    "Name": "Georgetown",
+    "OpenDate": "2001-07-30",
+    "ClosedDate": null,
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 111,
+    "Name": "Danville",
+    "OpenDate": "2003-06-09",
+    "ClosedDate": null,
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 112,
+    "Name": "Leestown Road",
+    "OpenDate": "2004-11-15",
+    "ClosedDate": null,
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 113,
+    "Name": "Crestview Hills",
+    "OpenDate": "1993-04-05",
+    "ClosedDate": null,
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 114,
+    "Name": "Florence",
+    "OpenDate": "1988-11-14",
+    "ClosedDate": null,
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 115,
+    "Name": "Highland Heights",
+    "OpenDate": "2000-11-13",
+    "ClosedDate": null,
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 116,
+    "Name": "Maysville",
+    "OpenDate": "2005-09-05",
+    "ClosedDate": null,
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 121,
+    "Name": "24th & Baseline",
+    "OpenDate": "2004-10-04",
+    "ClosedDate": null,
+    "TimeZoneName": "America/Phoenix"
+  },
+  {
+    "Id": 122,
+    "Name": "44th & Thomas",
+    "OpenDate": "1995-05-22",
+    "ClosedDate": null,
+    "TimeZoneName": "America/Phoenix"
+  },
+  {
+    "Id": 123,
+    "Name": "51st and Baseline",
+    "OpenDate": "2007-04-23",
+    "ClosedDate": null,
+    "TimeZoneName": "America/Phoenix"
+  },
+  {
+    "Id": 124,
+    "Name": "56th & Elliot",
+    "OpenDate": "1994-06-27",
+    "ClosedDate": "2018-11-13",
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 125,
+    "Name": "59th & Peoria",
+    "OpenDate": "1996-08-19",
+    "ClosedDate": null,
+    "TimeZoneName": "America/Phoenix"
+  },
+  {
+    "Id": 126,
+    "Name": "83rd & Bell",
+    "OpenDate": "1993-09-27",
+    "ClosedDate": null,
+    "TimeZoneName": "America/Phoenix"
+  },
+  {
+    "Id": 127,
+    "Name": "91st & Northern",
+    "OpenDate": "2005-01-17",
+    "ClosedDate": null,
+    "TimeZoneName": "America/Phoenix"
+  },
+  {
+    "Id": 128,
+    "Name": "Baseline & Gilbert",
+    "OpenDate": "1993-06-14",
+    "ClosedDate": null,
+    "TimeZoneName": "America/Phoenix"
+  },
+  {
+    "Id": 129,
+    "Name": "Brown & Higley",
+    "OpenDate": "1998-10-20",
+    "ClosedDate": null,
+    "TimeZoneName": "America/Phoenix"
+  },
+  {
+    "Id": 131,
+    "Name": "Foothills Mall",
+    "OpenDate": "1997-03-25",
+    "ClosedDate": null,
+    "TimeZoneName": "America/Phoenix"
+  },
+  {
+    "Id": 133,
+    "Name": "Gilbert Gateway",
+    "OpenDate": "2005-09-19",
+    "ClosedDate": null,
+    "TimeZoneName": "America/Phoenix"
+  },
+  {
+    "Id": 134,
+    "Name": "Grand & Bell",
+    "OpenDate": "2001-06-25",
+    "ClosedDate": null,
+    "TimeZoneName": "America/Phoenix"
+  },
+  {
+    "Id": 135,
+    "Name": "Grant & Swan",
+    "OpenDate": "2000-01-24",
+    "ClosedDate": "2018-01-13",
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 136,
+    "Name": "Happy Valley",
+    "OpenDate": "2006-01-16",
+    "ClosedDate": "2017-12-01",
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 137,
+    "Name": "Litchfield McDowell",
+    "OpenDate": "2000-10-16",
+    "ClosedDate": null,
+    "TimeZoneName": "America/Phoenix"
+  },
+  {
+    "Id": 138,
+    "Name": "Mesa",
+    "OpenDate": "1992-10-09",
+    "ClosedDate": null,
+    "TimeZoneName": "America/Phoenix"
+  },
+  {
+    "Id": 139,
+    "Name": "Park Mall",
+    "OpenDate": "1993-05-17",
+    "ClosedDate": null,
+    "TimeZoneName": "America/Phoenix"
+  },
+  {
+    "Id": 140,
+    "Name": "Phoenix I",
+    "OpenDate": "1990-12-11",
+    "ClosedDate": "2017-10-22",
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 141,
+    "Name": "Prescott",
+    "OpenDate": "1996-02-26",
+    "ClosedDate": null,
+    "TimeZoneName": "America/Phoenix"
+  },
+  {
+    "Id": 143,
+    "Name": "Rural & Broadway",
+    "OpenDate": "1997-04-22",
+    "ClosedDate": "2018-09-21",
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 144,
+    "Name": "Sierra Vista",
+    "OpenDate": "2003-09-08",
+    "ClosedDate": null,
+    "TimeZoneName": "America/Phoenix"
+  },
+  {
+    "Id": 145,
+    "Name": "Superstition Springs",
+    "OpenDate": "1992-12-07",
+    "ClosedDate": null,
+    "TimeZoneName": "America/Phoenix"
+  },
+  {
+    "Id": 146,
+    "Name": "Tucson",
+    "OpenDate": "1991-09-09",
+    "ClosedDate": "2018-06-14",
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 147,
+    "Name": "Uptown Plaza",
+    "OpenDate": "1995-10-09",
+    "ClosedDate": "2024-04-07",
+    "TimeZoneName": "America/Phoenix"
+  },
+  {
+    "Id": 148,
+    "Name": "Desert Sky",
+    "OpenDate": "2015-05-18",
+    "ClosedDate": null,
+    "TimeZoneName": "America/Phoenix"
+  },
+  {
+    "Id": 149,
+    "Name": "Tempe",
+    "OpenDate": "2022-12-20",
+    "ClosedDate": "2023-05-22",
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 150,
+    "Name": "INV Brownsville",
+    "OpenDate": "2022-12-26",
+    "ClosedDate": "2022-12-01",
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 151,
+    "Name": "Beechmont",
+    "OpenDate": "2002-09-03",
+    "ClosedDate": "2018-09-21",
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 152,
+    "Name": "Blue Ash",
+    "OpenDate": "1989-11-06",
+    "ClosedDate": "2017-07-10",
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 153,
+    "Name": "Boardman",
+    "OpenDate": "1998-11-17",
+    "ClosedDate": null,
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 154,
+    "Name": "Brentwood",
+    "OpenDate": "1999-11-16",
+    "ClosedDate": "2018-11-13",
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 155,
+    "Name": "Brice Road",
+    "OpenDate": "1990-04-23",
+    "ClosedDate": null,
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 156,
+    "Name": "Chillicothe",
+    "OpenDate": "2001-11-19",
+    "ClosedDate": null,
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 157,
+    "Name": "Dayton",
+    "OpenDate": "1989-02-27",
+    "ClosedDate": null,
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 158,
+    "Name": "East Broad",
+    "OpenDate": "1992-11-09",
+    "ClosedDate": "2016-10-13",
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 159,
+    "Name": "Eastgate",
+    "OpenDate": "1992-08-17",
+    "ClosedDate": "2024-04-28",
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 160,
+    "Name": "Fairfield",
+    "OpenDate": "2002-05-28",
+    "ClosedDate": null,
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 161,
+    "Name": "Georgesville Road",
+    "OpenDate": "2000-05-22",
+    "ClosedDate": null,
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 162,
+    "Name": "Governor's Pointe",
+    "OpenDate": "1997-07-01",
+    "ClosedDate": "2018-03-25",
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 163,
+    "Name": "Graceland",
+    "OpenDate": "2006-07-10",
+    "ClosedDate": "2016-07-02",
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 164,
+    "Name": "Grove City",
+    "OpenDate": "2001-01-29",
+    "ClosedDate": null,
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 165,
+    "Name": "Hamilton",
+    "OpenDate": "1993-09-06",
+    "ClosedDate": null,
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 166,
+    "Name": "Heath",
+    "OpenDate": "1991-07-15",
+    "ClosedDate": null,
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 167,
+    "Name": "Hilliard Rome",
+    "OpenDate": "1998-03-24",
+    "ClosedDate": null,
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 168,
+    "Name": "Huber Heights",
+    "OpenDate": "1994-10-03",
+    "ClosedDate": null,
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 169,
+    "Name": "Indian Springs",
+    "OpenDate": "2006-10-16",
+    "ClosedDate": "2018-11-13",
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 170,
+    "Name": "Lancaster",
+    "OpenDate": "1995-08-07",
+    "ClosedDate": null,
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 171,
+    "Name": "Marion",
+    "OpenDate": "1996-09-23",
+    "ClosedDate": null,
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 172,
+    "Name": "Marysville",
+    "OpenDate": "2006-06-12",
+    "ClosedDate": null,
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 173,
+    "Name": "Middletown",
+    "OpenDate": "1994-06-13",
+    "ClosedDate": null,
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 174,
+    "Name": "Morse Road",
+    "OpenDate": "1996-05-20",
+    "ClosedDate": null,
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 175,
+    "Name": "Niles",
+    "OpenDate": "1995-08-28",
+    "ClosedDate": null,
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 176,
+    "Name": "Northgate",
+    "OpenDate": "1994-01-17",
+    "ClosedDate": "2018-06-30",
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 177,
+    "Name": "Polaris",
+    "OpenDate": "1999-12-20",
+    "ClosedDate": "2026-06-18",
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 178,
+    "Name": "Brownsville TX",
+    "OpenDate": "2023-02-27",
+    "ClosedDate": null,
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 179,
+    "Name": "Sidney",
+    "OpenDate": "2003-11-17",
+    "ClosedDate": null,
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 180,
+    "Name": "Springboro",
+    "OpenDate": "2002-11-18",
+    "ClosedDate": null,
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 181,
+    "Name": "Springfield",
+    "OpenDate": "1994-12-05",
+    "ClosedDate": null,
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 182,
+    "Name": "Troy",
+    "OpenDate": "1996-06-24",
+    "ClosedDate": null,
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 183,
+    "Name": "Union Centre",
+    "OpenDate": "2000-08-14",
+    "ClosedDate": null,
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 184,
+    "Name": "University City",
+    "OpenDate": "1993-06-21",
+    "ClosedDate": "2018-03-25",
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 185,
+    "Name": "Western Hills",
+    "OpenDate": "1991-12-16",
+    "ClosedDate": "2018-04-22",
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 186,
+    "Name": "Wilmington Pike",
+    "OpenDate": "1998-12-15",
+    "ClosedDate": "2018-06-30",
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 187,
+    "Name": "Woodman & Park",
+    "OpenDate": "2005-05-16",
+    "ClosedDate": null,
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 188,
+    "Name": "Xenia",
+    "OpenDate": "2007-04-23",
+    "ClosedDate": null,
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 195,
+    "Name": "Hermitage",
+    "OpenDate": "1997-02-25",
+    "ClosedDate": null,
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 196,
+    "Name": "Richmond IN",
+    "OpenDate": "1995-05-29",
+    "ClosedDate": null,
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 197,
+    "Name": "Gladstone",
+    "OpenDate": "1987-06-16",
+    "ClosedDate": null,
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 198,
+    "Name": "Blue Springs",
+    "OpenDate": "1990-12-20",
+    "ClosedDate": null,
+    "TimeZoneName": "America/Chicago"
+  },
+  {
+    "Id": 900,
+    "Name": "Support Center",
+    "OpenDate": "2012-12-27",
+    "ClosedDate": "2012-12-27",
+    "TimeZoneName": "America/Chicago"
+  }
+]
