@@ -1,0 +1,13 @@
+# Database
+restaurant_analytics.db
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Data facts
+data/facts/
+data/fact/
+
+# Processed data
+processed/
