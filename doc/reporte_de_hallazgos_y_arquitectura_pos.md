@@ -1,5 +1,7 @@
 # Reporte Técnico de Hallazgos y Arquitectura de Datos
 
+> **Historical exploration report.** The table-preparation notebook named below is absent from this checkout. Some tables, proposals, and figures describe earlier work. See the [final project guide](../README.md) for the implemented workflow, verified export counts, and sharing constraints. This report includes operational examples and requires review before external distribution.
+
 **Diagnóstico Exploratorio y Oportunidades de Detección de Anomalías en POS (Applebee's)**
 
 > **Resumen Ejecutivo:** El análisis sobre `restaurant_analytics.db` (115 días operativos: `2026-04-28` al `2026-08-20`) confirma **100% de integridad referencial** entre **2,142,846 tickets** y **28,558,925 líneas de producto**, sin valores nulos ni duplicados en clave compuesta. No obstante, emergen señales tempranas relevantes —**166,881 líneas con cantidad** $\le 0$ ($0.5843\%$), **766 líneas con precio negativo** ($0.0027\%$) y **8 tickets con pago total negativo**— junto con una oportunidad crítica: integrar las tablas semiestructuradas (`fact_discounts`, `fact_voids`, `fact_payments` y las 119 particiones de `raw_json_records`), cuyo esquema JSON resultó 100% válido y contiene trazabilidad directa de aprobaciones gerenciales (`ManagerId`), marcas de tiempo intradía (`OpenTime`, `CloseTime`, `OrderTime`), propinas y catálogos maestros.

@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Applebee's | Loss Prevention Intelligence</title>
+  <link rel="stylesheet" href="dashboard.css">
+  <script defer src="audit-copilot.js"></script>
+  <script defer src="dashboard.js"></script>
+</head>
+<body>
+  <div id="dashboard-shell">
+  <header class="masthead">
+    <div class="wrap">
+      <p class="brand">THE-SKILLEST <span> / </span> SUN HOLDINGS · DATABRICKS CHALLENGE</p>
+      <h1>Applebee's | Loss Prevention Intelligence</h1>
+      <p class="subtitle">Turning POS data into actionable investigation priorities</p>
+    </div>
+  </header>
+  <div class="navigation">
+    <nav class="wrap" aria-label="Dashboard views">
+      <button disabled data-view="overview" aria-current="page">Executive Overview</button>
+      <button disabled data-view="employees">Investigation Queue</button>
+      <button disabled data-view="dyads">Approval Relationships</button>
+      <button disabled data-view="vouchers">Voucher Reuse</button>
+    </nav>
+  </div>
+  <main class="wrap">
+    <div id="data-status" class="notice" role="status">Loading pipeline results...</div>
+    <section id="overview" hidden>
+      <h2>Executive Overview</h2>
+      <div id="kpis" class="kpis"></div>
+      <section class="card insight" aria-labelledby="insight-title">
+        <h3 id="insight-title">Executive Insight</h3>
+        <p id="insight"></p>
+        <p id="insight-method"></p>
+      </section>
+      <div class="charts">
+        <section class="card"><h3>Flags per selected profile</h3><p>Select a bar to filter the priority queue.</p><div id="flag-counts"></div></section>
+        <section class="card"><h3>Triggered indicators</h3><p>Selected profiles can have more than one indicator. Select a bar to investigate.</p><div id="indicators"></div></section>
+      </div>
+      <details class="card breakdown">
+        <summary>Data sources and coverage</summary>
+        <ul id="sources"></ul>
+        <p>Employee and manager aliases are generated locally. The exports contain aggregates. Transaction-level coverage, payment mix and model validation outcomes are unavailable. Financial amounts are shown in the source units.</p>
+        <p>The Benjamini-Hochberg setting of q = 0.10 is a methodological target. The supplied exports do not establish an observed false discovery rate.</p>
+      </details>
+    </section>
+    <section id="workbench" hidden>
+      <div class="heading"><div><h2 id="view-title"></h2><p id="view-hint"></p></div><button id="export" class="primary">Export filtered CSV</button></div>
+      <div class="workbench">
+        <section class="card records" aria-label="Investigation records">
+          <div class="filters">
+            <label>Search <input id="search" type="search"></label>
+            <label>Store <select id="store"></select></label>
+            <label id="selection-label">Conformal selection <select id="selection"><option value="selected">Selected only</option><option value="">All ranked profiles</option><option value="other">Outside selection</option></select></label>
+            <label id="indicator-label">Triggered indicator <select id="indicator"></select></label>
+            <label id="status-label">Roster status <select id="status"><option value="">All statuses</option><option value="active">Active</option><option value="deleted">Removed</option><option value="unknown">Unknown</option></select></label>
+            <label id="flags-label">Risk flags <select id="flags"><option value="">Any count</option></select></label>
+            <label>Sort by <select id="sort"></select></label>
+            <button id="reset">Reset filters</button>
+          </div>
+          <p id="count" class="count" aria-live="polite"></p>
+          <div class="table-area" tabindex="0" aria-label="Scrollable results"><table><thead id="table-head"></thead><tbody id="table-body"></tbody></table></div>
+          <div class="pagination"><button id="prev">Previous</button><span id="page" aria-live="polite"></span><button id="next">Next</button></div>
+        </section>
+        <aside class="card case" aria-labelledby="case-title">
+          <h3 id="case-title">Case Investigation</h3>
+          <div id="case-body" aria-live="polite"></div>
+          <button id="export-case" hidden>Export selected case</button>
+          <p class="disclaimer">Anomalies are signals for review. They do not prove fraud.</p>
+        </aside>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap">
+    <p>The-Skillest &#183; POS Loss Prevention</p>
+    <p id="data-source" class="data-source" hidden>Data source: pipeline CSV outputs &#183; employee and manager identities masked for presentation.</p>
+  </footer>
+  </div>
+  <div class="copilot-widget">
+    <section id="audit-copilot" class="copilot-window" role="dialog" aria-labelledby="copilot-title" hidden inert>
+      <header class="copilot-header">
+        <div><h2 id="copilot-title">Audit Copilot</h2><p>Offline &#183; Evidence-based</p></div>
+        <button id="copilot-close" type="button" aria-label="Close Audit Copilot">&#215;</button>
+      </header>
+      <div class="copilot-context-bar">
+        <strong id="copilot-context" aria-live="polite"></strong>
+        <span>Rule-based offline assistant</span>
+      </div>
+      <div id="copilot-thread" class="copilot-thread" tabindex="0" aria-label="Audit Copilot conversation">
+        <p id="copilot-welcome" class="copilot-bubble"></p>
+        <details class="copilot-suggestions" open>
+          <summary>Suggested questions</summary>
+          <div id="copilot-prompts" class="copilot-prompts"></div>
+        </details>
+        <div id="copilot-history" role="log" aria-label="Conversation history"></div>
+      </div>
+      <form id="copilot-form">
+        <label for="copilot-question">Ask Audit Copilot</label>
+        <div class="copilot-input">
+          <input id="copilot-question" type="text" maxlength="300" autocomplete="off" placeholder="Type a question" required>
+          <button type="submit" class="primary">Send</button>
+        </div>
+      </form>
+    </section>
+    <button id="copilot-toggle" type="button" class="copilot-launcher" aria-label="Open Audit Copilot" aria-controls="audit-copilot" aria-expanded="false" title="Audit Copilot">
+      <svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M4 5.5h16a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H9l-5 3v-3a1 1 0 0 1-1-1v-10a1 1 0 0 1 1-1Z"/>
+        <path d="M7.5 10h9m-9 3.5h6"/>
+      </svg>
+    </button>
+  </div>
+</body>
+</html>
